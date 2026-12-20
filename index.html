@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kanchaliwali – New Arrivals | Ethnic wear delivered across India</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Hind:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#fff;--ink:#111;--muted:#6b6b72;--line:#e6e6e8;--soft:#f5f5f6;--accent:#c2185b;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Hind,system-ui,sans-serif;font-size:16px;line-height:1.5}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1280px;margin:0 auto;padding:0 16px}
+.bar{background:var(--ink);color:#fff;text-align:center;font-size:14px;padding:7px 12px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;height:62px}
+.logo{font-family:'Yatra One',Georgia,serif;font-size:28px;color:var(--ink);text-decoration:none;line-height:1}
+.logo i{font-style:normal;color:var(--accent)}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;border-top:1px solid var(--line)}
+nav button{background:none;border:0;padding:11px 14px;font-weight:600;white-space:nowrap;border-bottom:2px solid transparent}
+nav button[aria-current="true"]{border-bottom-color:var(--ink)}
+.cartbtn{background:none;border:1px solid var(--ink);border-radius:999px;padding:6px 16px;font-weight:600}
+.banner{height:200px;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;background:repeating-linear-gradient(45deg,#1d2350 0 16px,#c2185b 16px 20px),#1d2350}
+.banner div{background:rgba(17,17,17,.62);padding:18px 32px}
+.banner h1{margin:0;font-family:'Yatra One',Georgia,serif;font-weight:400;font-size:clamp(30px,6vw,52px);line-height:1.1}
+.banner p{margin:4px 0 0;font-size:15px}
+.crumb{color:var(--muted);font-size:14px;padding:14px 0 0}
+.tool{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line)}
+.tool .f{display:flex;gap:10px;flex-wrap:wrap}
+select,input{background:#fff;border:1px solid var(--line);border-radius:4px;padding:8px 10px;width:100%}
+.tool select{width:auto}
+.count{color:var(--muted);font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px 14px;padding:22px 0}
+@media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+.card{display:flex;flex-direction:column;gap:6px}
+.pic{position:relative;aspect-ratio:3/4;display:flex;align-items:flex-end;padding:12px;color:#fff;font-family:'Yatra One',Georgia,serif;font-size:20px;text-shadow:0 1px 6px rgba(0,0,0,.5);overflow:hidden}
+.save{position:absolute;top:8px;left:8px;background:var(--accent);color:#fff;font:600 13px Hind,sans-serif;padding:2px 8px;text-shadow:none}
+.heart{position:absolute;top:6px;right:6px;width:34px;height:34px;border-radius:50%;border:0;background:#fff;font-size:18px;line-height:1;color:var(--ink)}
+.heart[aria-pressed="true"]{color:var(--accent)}
+.add{width:100%;background:var(--ink);color:#fff;border:0;padding:10px;font-weight:600}
+.card h3{margin:0;font-size:16px;font-weight:500}
+.pr{display:flex;gap:8px;align-items:baseline}
+.pr s{color:var(--muted);font-size:14px}.pr b{font-size:17px}
+.more{display:block;margin:0 auto 48px;background:#fff;border:1px solid var(--ink);padding:11px 40px;font-weight:600}
+.about{border-top:1px solid var(--line);padding:32px 0;max-width:780px}
+.about h2{font-size:22px;margin:0 0 8px}.about p{color:var(--muted);margin:0 0 12px}
+footer{background:var(--soft);border-top:1px solid var(--line);padding:36px 0 28px;font-size:15px}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:24px}
+.fg h4{margin:0 0 8px;font-size:15px}.fg p,.fg a{display:block;margin:0 0 6px;color:var(--muted);text-decoration:none}
+.fg .nl{display:flex;gap:6px}.fg .nl button{background:var(--ink);color:#fff;border:0;padding:0 14px;border-radius:4px}
+.copy{margin-top:24px;color:var(--muted);font-size:14px}
+.panel{position:fixed;inset:0;background:rgba(10,10,20,.5);display:none;z-index:20;justify-content:flex-end}
+.panel.open{display:flex}.panel.mid{justify-content:center;align-items:center}
+.sheet{background:#fff;width:min(440px,100%);height:100%;overflow:auto;padding:20px;padding-top:calc(20px + env(safe-area-inset-top,0px));padding-bottom:calc(20px + env(safe-area-inset-bottom,0px))}
+.mid .sheet{height:auto;max-height:90%;border-radius:8px;width:min(380px,92%)}
+.sheet h2{margin:0 0 12px;font-size:22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chips button{min-width:56px;padding:10px 14px;background:#fff;border:1px solid var(--ink);font-weight:600}
+.chips button:hover{background:var(--ink);color:#fff}
+.item{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.item .t{width:48px;height:62px;flex:none}.item .n{flex:1}.item small{color:var(--muted)}
+.qty button{width:28px;height:28px;border:1px solid var(--line);background:#fff;border-radius:50%}
+.sum{margin:16px 0;display:grid;gap:4px}.sum div{display:flex;justify-content:space-between}
+.sum .g{color:#0a7a3d}.sum .tot{font-weight:700;font-size:20px;border-top:1px solid var(--line);padding-top:8px;margin-top:4px}
+.btn{display:block;width:100%;background:var(--ink);color:#fff;border:0;padding:13px;font-weight:600}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+label{display:block;font-size:14px;color:var(--muted);margin:10px 0 4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:520px){.two{grid-template-columns:1fr}}
+.pay{display:grid;gap:8px;margin-top:6px}
+.pay label{display:flex;gap:10px;align-items:center;color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:10px;margin:0}
+.pay input{width:auto}
+.err{color:var(--accent);min-height:22px;margin:8px 0 0}
+.link{background:none;border:0;color:var(--muted);text-decoration:underline;padding:0}
+.demo{font-size:14px;color:var(--muted);border-left:3px solid var(--accent);padding-left:10px;margin:14px 0}
+.empty{padding:40px 0;text-align:center;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.logo{display:flex;align-items:center;gap:10px}.logo img{width:44px;height:44px;border-radius:50%;object-fit:cover;display:block}
+.banner{display:grid;grid-template-columns:repeat(3,1fr);height:clamp(220px,34vw,380px);position:relative;background:none}
+.banner img{width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block}
+.banner .bt{position:absolute;left:50%;top:74%;transform:translate(-50%,-50%);width:max-content;max-width:90%;text-align:center;background:transparent;padding:0;text-shadow:0 2px 12px rgba(0,0,0,.8),0 0 4px rgba(0,0,0,.6)}
+.pic{padding:0}.pic>img{width:100%;height:100%;object-fit:cover;display:block}
+.th{display:flex;gap:6px}.th button{width:44px;height:56px;padding:0;border:1px solid var(--line);background:#fff}.th img{width:100%;height:100%;object-fit:cover;display:block}
+.item img.t{object-fit:cover}
+</style>
+</head>
+<body>
+<div class="bar">Extra 5% off on all prepaid orders · Free shipping above ₹1,499 · Delivery all over India</div>
+<header>
+<div class="wrap"><div class="top"><a class="logo" href="#top"><img id="lg" alt="" width="44" height="44">Kanchali<i>wali</i></a><button class="cartbtn" id="openCart">Cart (<span id="cnt">0</span>)</button></div></div>
+<div class="wrap"><nav id="nav" aria-label="Categories"></nav></div>
+</header>
+<main id="top">
+<div class="banner"><img id="b1" alt="Handcrafted Aangi lehenga set"><img id="b2" alt="Anaya lehenga set"><img id="b3" alt="Organza saree with gota blouse"><div class="bt"><h1>New Arrivals</h1><p>Handcrafted Rajasthani wear, delivered across India</p></div></div>
+<div class="wrap">
+<div class="crumb">Home / Shop / <span id="crumb">New Arrivals</span></div>
+<div class="tool"><div class="f">
+<label class="count" style="margin:0" for="pf">Price</label><select id="pf"><option value="0">All prices</option><option value="1">Under ₹3,000</option><option value="2">₹3,000 to ₹5,000</option><option value="3">Above ₹5,000</option></select>
+<label class="count" style="margin:0" for="so">Sort by</label><select id="so"><option value="f">Featured</option><option value="l">Price, low to high</option><option value="h">Price, high to low</option><option value="a">Name, A to Z</option></select></div>
+<span class="count" id="total"></span></div>
+<div class="grid" id="grid"></div>
+<button class="more" id="more">Load more</button>
+<section class="about"><h2>Rajasthani wear for everyday and festivals</h2><p>Kanchaliwali makes handcrafted lehenga sets and sarees with gota work and traditional Rajasthani borders. Dm us for customisation. Every order ships to any pincode in India, and prepaid orders get an extra 5% off.</p></section>
+</div>
+</main>
+<footer><div class="wrap"><div class="fg">
+<div><h4>Kanchaliwali</h4><p>Jaipur, Rajasthan</p><p>Phone: YOUR_PHONE · Email: YOUR_EMAIL</p><a href="https://www.instagram.com/kanchali_wali" target="_blank" rel="noopener">Instagram: @kanchali_wali</a></div>
+<div><h4>Shop</h4><a href="#top">New arrivals</a><a href="#top">Lehengas</a><a href="#top">Sarees</a></div>
+<div><h4>Info</h4><a href="policies.html#shipping">Shipping policy</a><a href="policies.html#returns">Returns and refunds</a><a href="policies.html#privacy">Privacy policy</a><a href="policies.html#terms">Terms and conditions</a><a href="policies.html#contact">Contact us</a></div>
+<div><h4>Get new drops first</h4><div class="nl"><input id="em2" type="email" placeholder="Email" aria-label="Email"><button id="sub">Join</button></div><p id="subm" style="margin-top:6px"></p></div>
+</div><div class="copy">© 2026 Kanchaliwali</div></div></footer>
+
+<div class="panel mid" id="szPanel"><div class="sheet" role="dialog" aria-label="Select size"><h2 id="szT">Select size</h2><div class="chips" id="chips"></div><button class="link" data-close>Cancel</button></div></div>
+
+<div class="panel" id="cartPanel"><div class="sheet" role="dialog" aria-label="Your cart">
+<h2>Cart</h2><div id="items"></div><div class="sum" id="sum"></div>
+<button class="btn" id="toCheckout">Checkout</button>
+<p style="text-align:center"><button class="link" data-close>Keep shopping</button></p></div></div>
+
+<div class="panel" id="coPanel"><div class="sheet" role="dialog" aria-label="Checkout">
+<h2>Delivery and payment</h2>
+<div id="coForm">
+<label for="nm">Full name</label><input id="nm" autocomplete="name">
+<div class="two"><div><label for="ph">Mobile number</label><input id="ph" inputmode="numeric" maxlength="10" autocomplete="tel"></div><div><label for="em">Email</label><input id="em" type="email" autocomplete="email"></div></div>
+<label for="ad">Address</label><input id="ad" autocomplete="street-address">
+<div class="two"><div><label for="ct">City</label><input id="ct"></div><div><label for="pc">Pincode</label><input id="pc" inputmode="numeric" maxlength="6"></div></div>
+<label for="st">State</label><select id="st"></select>
+<p class="demo">On the next screen you can pay by UPI, card, net banking or wallet. Payment is processed securely by Razorpay.</p>
+<div class="sum" id="coSum"></div><p class="err" id="err" role="alert"></p>
+<button class="btn" id="payBtn">Pay</button>
+<p style="text-align:center"><button class="link" data-close>Back to cart</button></p></div>
+<div id="done" hidden><h2>Order placed</h2><p id="doneMsg"></p><button class="btn" id="again">Continue shopping</button></div>
+</div></div>
+
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script>
+var P=[],CFG={discountPct:5,freeShippingAbove:1499,shippingFee:79};
+function byId(i){return P.filter(function(x){return x.id==i})[0]}
+var sel={},S=["XS","S","M","L","XL","XXL"],cart=[],wish={},cat="All",lim=8,pend=null;
+var STATES="Andhra Pradesh,Assam,Bihar,Chhattisgarh,Delhi,Goa,Gujarat,Haryana,Himachal Pradesh,Jharkhand,Karnataka,Kerala,Madhya Pradesh,Maharashtra,Odisha,Punjab,Rajasthan,Tamil Nadu,Telangana,Uttar Pradesh,Uttarakhand,West Bengal,Other state or UT".split(",");
+var $=function(i){return document.getElementById(i)};
+var inr=function(n){return "₹"+n.toLocaleString("en-IN")};
+try{var s=localStorage.getItem("kw_cart");if(s)cart=JSON.parse(s)||[]}catch(e){}
+function save(){try{localStorage.setItem("kw_cart",JSON.stringify(cart))}catch(e){}}
+function sw(p){return p.id%2?"background:repeating-linear-gradient(45deg,"+p.a+" 0 14px,"+p.b+" 14px 18px),"+p.a:"background:radial-gradient(circle,"+p.b+" 3px,transparent 4px) 0 0/18px 18px,"+p.a}
+function nav(){var cs=["All"].concat(P.map(function(x){return x.c}).filter(function(v,i,a){return a.indexOf(v)==i}));
+$("nav").innerHTML=cs.map(function(c){return '<button data-c="'+c+'" aria-current="'+(c==cat)+'">'+(c=="All"?"New Arrivals":c)+'</button>'}).join("")}
+function list(){var l=P.filter(function(p){return cat=="All"||p.c==cat}),f=$("pf").value,so=$("so").value;
+l=l.filter(function(p){return f=="0"||(f=="1"&&p.p<3000)||(f=="2"&&p.p>=3000&&p.p<=5000)||(f=="3"&&p.p>5000)});
+if(so=="l")l.sort(function(a,b){return a.p-b.p});if(so=="h")l.sort(function(a,b){return b.p-a.p});if(so=="a")l.sort(function(a,b){return a.n<b.n?-1:1});return l}
+function grid(){var l=list(),v=l.slice(0,lim);$("total").textContent=l.length+" products";$("crumb").textContent=cat=="All"?"New Arrivals":cat;
+$("grid").innerHTML=v.length?v.map(function(p){return '<article class="card"><div class="pic"><img src="'+p.im[sel[p.id]||0]+'" alt="'+p.n+'"><span class="save">Save '+p.off+'%</span><button class="heart" data-w="'+p.id+'" aria-pressed="'+!!wish[p.id]+'" aria-label="Add '+p.n+' to wishlist">'+(wish[p.id]?"♥":"♡")+'</button></div><div class="th">'+p.im.map(function(u,k){return '<button data-t="'+p.id+'" data-k="'+k+'" aria-label="Photo '+(k+1)+'"><img src="'+u+'" alt=""></button>'}).join("")+'</div><h3>'+p.n+'</h3><div class="pr"><b>'+inr(p.p)+'</b><s>'+inr(p.m)+'</s></div><button class="add" data-add="'+p.id+'">Add to cart</button></article>'}).join(""):'<p class="empty" style="grid-column:1/-1">No products in this price range. Try another price filter.</p>';
+$("more").style.display=l.length>lim?"block":"none"}
+function totals(){var sub=cart.reduce(function(t,i){return t+i.p*i.q},0),d=Math.round(sub*CFG.discountPct/100),sh=sub==0||sub>=CFG.freeShippingAbove?0:CFG.shippingFee;return{sub:sub,d:d,sh:sh,tot:sub-d+sh}}
+function sumHtml(){var t=totals();return '<div><span>Subtotal</span><span>'+inr(t.sub)+'</span></div><div class="g"><span>Prepaid discount ('+CFG.discountPct+'%)</span><span>−'+inr(t.d)+'</span></div><div><span>Shipping</span><span>'+(t.sh?inr(t.sh):"Free")+'</span></div><div class="tot"><span>Total</span><span>'+inr(t.tot)+'</span></div>'}
+function render(){$("cnt").textContent=cart.reduce(function(t,i){return t+i.q},0);
+$("items").innerHTML=cart.length?cart.map(function(i,k){var p=byId(i.id);return '<div class="item"><img class="t" src="'+p.im[0]+'" alt=""><div class="n">'+p.n+'<br><small>Size '+i.z+' · '+inr(i.p)+'</small></div><div class="qty"><button data-q="'+k+'" data-d="-1" aria-label="Remove one">−</button> '+i.q+' <button data-q="'+k+'" data-d="1" aria-label="Add one">+</button></div></div>'}).join(""):'<p class="empty">Your cart is empty. Add a piece from New Arrivals.</p>';
+$("sum").innerHTML=cart.length?sumHtml():"";$("toCheckout").disabled=!cart.length;save()}
+function open(id){$(id).classList.add("open")}
+function closeAll(){document.querySelectorAll(".panel").forEach(function(p){p.classList.remove("open")})}
+document.addEventListener("click",function(e){var t=e.target;
+var tb=t.closest&&t.closest("[data-t]");if(tb){sel[tb.dataset.t]=+tb.dataset.k;grid()}
+if(t.dataset.c){cat=t.dataset.c;lim=8;nav();grid()}
+if(t.dataset.w){wish[t.dataset.w]=!wish[t.dataset.w];grid()}
+if(t.dataset.add){pend=byId(t.dataset.add);$("szT").textContent="Select size: "+pend.n;$("chips").innerHTML=S.map(function(z){return '<button data-z="'+z+'">'+z+'</button>'}).join("");open("szPanel")}
+if(t.dataset.z&&pend){var f=cart.filter(function(i){return i.id==pend.id&&i.z==t.dataset.z})[0];if(f)f.q++;else cart.push({id:pend.id,z:t.dataset.z,p:pend.p,q:1});render();closeAll();open("cartPanel")}
+if(t.dataset.q){var i=cart[+t.dataset.q];i.q+=+t.dataset.d;if(i.q<1)cart.splice(+t.dataset.q,1);render()}
+if(t.hasAttribute("data-close")){var co=$("coPanel").classList.contains("open");closeAll();if(co)open("cartPanel")}
+if(t.classList.contains("panel"))closeAll()});
+$("more").onclick=function(){lim+=8;grid()};
+$("pf").onchange=$("so").onchange=function(){lim=8;grid()};
+$("openCart").onclick=function(){open("cartPanel")};
+$("sub").onclick=function(){$("subm").textContent=/^\S+@\S+\.\S+$/.test($("em2").value)?"Thanks, you are on the list (demo).":"Enter a valid email address."};
+$("toCheckout").onclick=function(){closeAll();$("coSum").innerHTML=sumHtml();$("payBtn").textContent="Pay "+inr(totals().tot);$("coForm").hidden=false;$("done").hidden=true;open("coPanel")};
+$("st").innerHTML=STATES.map(function(s){return "<option>"+s+"</option>"}).join("");
+$("payBtn").onclick=function(){var v=function(i){return $(i).value.trim()},e="";
+if(v("nm").length<2)e="Enter your full name.";
+else if(!/^[6-9]\d{9}$/.test(v("ph")))e="Enter a valid 10-digit mobile number.";
+else if(!/^\S+@\S+\.\S+$/.test(v("em")))e="Enter a valid email address.";
+else if(v("ad").length<6)e="Enter your full address.";
+else if(!v("ct"))e="Enter your city.";
+else if(!/^[1-9]\d{5}$/.test(v("pc")))e="Enter a valid 6-digit pincode.";
+$("err").textContent=e;if(e)return;
+var btn=$("payBtn"),label=btn.textContent;
+function reset(){btn.disabled=false;btn.textContent=label}
+btn.disabled=true;btn.textContent="Please wait...";
+var c={name:v("nm"),phone:v("ph"),email:v("em"),address:v("ad"),city:v("ct"),pincode:v("pc"),state:$("st").value};
+post("/api/create-order",{items:cart.map(function(i){return{id:i.id,size:i.z,qty:i.q}}),customer:c}).then(function(d){
+var rz=new Razorpay({key:d.key,amount:d.amount,currency:"INR",order_id:d.orderId,name:"Kanchaliwali",description:"Order "+d.receipt,image:"images/logo.jpg",prefill:{name:c.name,email:c.email,contact:c.phone},theme:{color:"#c2185b"},
+handler:function(r){post("/api/verify-payment",{orderId:r.razorpay_order_id,paymentId:r.razorpay_payment_id,signature:r.razorpay_signature}).then(function(){finish(d,c,r.razorpay_payment_id,true)}).catch(function(){finish(d,c,r.razorpay_payment_id,false)})},
+modal:{ondismiss:reset}});
+rz.on("payment.failed",function(r){$("err").textContent="Payment failed: "+r.error.description+". Please try again.";reset()});
+rz.open()}).catch(function(er){$("err").textContent=er.message;reset()})};
+function post(u,b){return fetch(u,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(b)}).then(function(r){return r.json().then(function(d){if(!r.ok)throw new Error(d.error||"Something went wrong");return d})})}
+function finish(d,c,pid,ok){$("doneMsg").textContent=ok?"Thank you, "+c.name.split(" ")[0]+". Payment received. Order "+d.receipt+" will be delivered to "+c.city+" – "+c.pincode+" in 5 to 8 working days. Payment ID: "+pid+".":"Payment received (ID "+pid+"), but we could not confirm it automatically. Please contact us with this ID and order "+d.receipt+".";
+cart=[];render();$("payBtn").disabled=false;$("coForm").hidden=true;$("done").hidden=false}
+$("again").onclick=closeAll;
+$("lg").src="images/logo.jpg";
+fetch("products.json").then(function(r){return r.json()}).then(function(d){CFG=d.config;P=d.products;P.forEach(function(x){x.off=Math.round((1-x.p/x.m)*100)});
+cart=cart.filter(function(i){return byId(i.id)});
+["b1","b2","b3"].forEach(function(id,k){$(id).src=P[k%P.length].im[0]});
+nav();grid();render()}).catch(function(){$("grid").innerHTML='<p class="empty" style="grid-column:1/-1">Could not load products. Please refresh the page.</p>'});
+</script>
+</body>
+</html>

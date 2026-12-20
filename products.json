@@ -1,0 +1,8 @@
+{
+  "config": { "discountPct": 5, "freeShippingAbove": 1499, "shippingFee": 79 },
+  "products": [
+    { "id": 1, "n": "Handcrafted Aangi Lehenga Set", "c": "Lehengas", "m": 7999, "p": 6999, "im": ["images/l1.jpg", "images/l2.jpg", "images/l3.jpg"] },
+    { "id": 2, "n": "Anaya Lehenga Set", "c": "Lehengas", "m": 3999, "p": 3499, "im": ["images/a1.jpg", "images/a2.jpg", "images/a3.jpg"] },
+    { "id": 3, "n": "Organza Saree with Gota Blouse", "c": "Sarees", "m": 3499, "p": 2999, "im": ["images/s1.jpg", "images/s2.jpg", "images/s3.jpg"] }
+  ]
+}
